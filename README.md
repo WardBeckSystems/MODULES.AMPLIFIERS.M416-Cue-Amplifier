@@ -15,6 +15,8 @@ Ward-Beck Systems M416, 1973|6. Wiki page: [M416 on WBSps.ca](https://wardbecksy
 
 **On the WBSps forum (2006|39 - 2014|47):** [1 topic](FORUM.md): what owners and technicians said about it.
 
+**Rumblings from the factory:** [12 answers](RUMBLINGS.md) from the Beck family: how it was made, bought and looked after.
+
 ## Circuit description
 
 From [1973 - M416 - P4.jpg](MANUALS/1973%20-%20M416%20-%20P4.jpg) page 1 (read by OCR; check against the pages). As data: [`CircuitDescription.json`](CircuitDescription.json).
